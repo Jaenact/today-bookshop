@@ -1,4 +1,4 @@
-const CACHE_NAME = 'today-bookshop-v1';
+const CACHE_NAME = 'today-bookshop-v2';
 const SHELL_ASSETS = [
   './',
   './index.html',
