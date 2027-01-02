@@ -773,7 +773,7 @@
   <main class="stitch-main hidden" id="tabBrowse">
     <section class="page-intro">
       <h1 class="page-h1">전체 서가</h1>
-      <p class="page-sub">총 41편 · 61화/장의 고전문학, 인문 철학, 오리지널 단편·장편.</p>
+      <p class="page-sub">총 41편 · 62화/장의 고전문학, 인문 철학, 오리지널 단편·장편.</p>
     </section>
     <div class="chip-group" id="browseGenreBar"></div>
     <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;">
@@ -981,9 +981,61 @@
 
 <script>
 // ─────────────────────────────────────────────
-// BOOK CATALOG (41 distinct works · 61 entries)
+// BOOK CATALOG (41 distinct works · 62 entries)
 // ─────────────────────────────────────────────
 const BOOKS = [
+{
+  "id": "jongno-radio-ch4",
+  "seriesId": "jongno-radio",
+  "seriesTitle": "종로 4가, 새벽 세 시의 전파사",
+  "chapterNo": 4,
+  "totalChapters": 4,
+  "isSerialOngoing": true,
+  "lengthType": "novel",
+  "editionNo": "L04-4",
+  "title": "종로 4가, 새벽 세 시의 전파사 — 4장. 눈 내리는 횡단보도",
+  "episodeLabel": "4장 · 연재 중",
+  "genre": "SF",
+  "genreDetail": "오리지널 장편 · 연재 중",
+  "author": "오늘의 책방 오리지널",
+  "year": 2027,
+  "date": "2027-01-02",
+  "coverTone": "tone-classic-world",
+  "isNew": true,
+  "readMinutes": 5,
+  "copyrightType": "original",
+  "copyrightLabel": "오리지널 연재",
+  "moods": [
+    "반전 미스터리",
+    "비 오는 밤",
+    "묵직한 여운"
+  ],
+  "mdNote": "2027년이라고 말할 수 없었던 3분의 대화. 전파 너머에서 들려온 마지막 발자국 소리",
+  "backCoverLine": "시간을 되돌릴 수 없는 건, 어쩌면 우리가 이미 건너온 겨울을 부끄러워하지 말라는 뜻인지도 모른다.",
+  "teaser": "1997년 겨울 새벽 세 시, 스피커 너머의 아버지와 마주한 은서. 그리고 태우의 할아버지가 그날 밤 끝내 전하지 못했던 한 가지 약속.",
+  "recap": "107.3MHz 마이크 단자를 연결한 새벽 세 시, 29년 전 사라진 은서의 아버지가 “거기 지금 몇 년도냐”고 응답했다.",
+  "coda": "5장에서는 할아버지의 낡은 흑색 수첩 마지막 장이 열립니다.",
+  "note": {
+    "kicker": "작가의 노트",
+    "original": "오리지널 창작 장편 연재 · 원작 없음 (오늘의 책방 전용 연재 · 1~4장 수록, 5장 이어짐)",
+    "points": [
+      "영감 키워드: 1997년 외환위기 직후의 겨울밤, 종로 4가 세운상가 공중전화, 3분 동안만 열리는 진공관의 잔열.",
+      "연재 안내: 4장에서는 1997년의 아버지와 2027년의 은서가 처음으로 진짜 안부를 주고받으며, 할아버지 서현우가 그 밤을 기록한 이유가 드러납니다."
+    ]
+  },
+  "paragraphs": [
+    "“……2027년이요.” 은서의 목소리는 젖은 종이처럼 가볍게 떨렸다. “아빠, 여기 2027년 1월이에요. 엄마도 잘 계시고, 나도 이제 아빠 그때 나이보다 한참 더 먹었어요.”",
+    "스피커 안에서 빗소리가 잠시 멎은 듯했다. 오직 진공관이 달아오르는 낮고 둥근 웅웅거림만이 작업대의 낡은 나사들을 가늘게 울렸다. 태우는 손바닥에 식은땀이 배는 것도 잊은 채 다이얼에서 손을 떼지 못했다. 바늘이 107.3에서 한 눈금만 비껴가도 이 29년의 다리는 곧바로 끊어질 것만 같았다.",
+    "“……그렇구나.” 아버지가 아주 길게 숨을 내쉬었다. “다행이다. 진짜로 다행이네.”",
+    "은서가 마이크를 두 손으로 바싹 끌어당기며 다급히 물었다. “아빠, 그날 밤에 어디로 가셨던 거예요? 세운상가 앞 횡단보도에서 눈이 많이 왔다면서요. 거기…… 아직 서 계신 거 아니에요?”",
+    "“종로 4가 공중전화 부스 안이야. 수화기 줄이 꽁꽁 얼었더라.” 아버지의 말끝에 옅은 웃음이 스쳤다. “방금 전에 어떤 늙은 전파사 아저씨가 문을 두드리더니, 이 라디오를 꼭 네 엄마 가게 문 앞에 두고 가라고 했거든. 그리고 새벽 세 시에 딱 한 번만 더 와 보라고.”",
+    "그 순간 태우의 시선이 할아버지의 흑색 수첩 모서리로 미끄러졌다. 1997년 1월 3일도, 1998년 1월 3일도 아니었다. 수첩의 여백에 희미한 연필로 적혀 있던 건 ‘오늘 밤, 미처 못 건넨 우산을 대신 건넬 것’이라는 단 한 줄이었다.",
+    "“아빠, 지금 거기 눈 와요?”",
+    "“응, 가로등 불빛 아래로 굵게 내리네.” 아버지의 목소리가 갑자기 한 톤 더 멀어졌다. 주황색 진공관의 빛이 가느다랗게 흔들리기 시작했다. “은서야, 미안한데 시간이 다 된 것 같다. 바늘이 자꾸 돌아가네. ……그날 내가 집에 못 들어간 건, 일부러가 아니었다. 그것만 꼭 기억해 줘.”",
+    "잡음이 파도처럼 밀려와 마지막 음절을 반쯤 삼켰다. “엄마한테 전해 줘. 다음 생엔 꼭—”",
+    "딱, 하고 릴레이 스위치가 떨어지는 소리와 함께 주황빛이 꺼졌다. 가게 안에는 다시 2027년의 차분한 형광등 소리와 빗방울이 남았다. 그러나 작업대 위의 낡은 목재 라디오는, 아직도 누군가의 손길이 닿은 것처럼 은은하게 따뜻했다."
+  ]
+},
 {
     "id": "little-prince-ch1",
     "seriesId": "little-prince",
@@ -2017,7 +2069,7 @@ const BOOKS = [
     "seriesId": "jongno-radio",
     "seriesTitle": "종로 4가, 새벽 세 시의 전파사",
     "chapterNo": 1,
-    "totalChapters": 3,
+    "totalChapters": 4,
     "isSerialOngoing": true,
     "lengthType": "novel",
     "editionNo": "L04-1",
@@ -2029,7 +2081,7 @@ const BOOKS = [
     "year": 2027,
     "date": "2027-01-02",
     "coverTone": "tone-classic-world",
-    "isNew": true,
+    "isNew": false,
     "readMinutes": 5,
     "copyrightType": "original",
     "copyrightLabel": "오리지널 연재",
@@ -2063,7 +2115,7 @@ const BOOKS = [
     "seriesId": "jongno-radio",
     "seriesTitle": "종로 4가, 새벽 세 시의 전파사",
     "chapterNo": 2,
-    "totalChapters": 3,
+    "totalChapters": 4,
     "isSerialOngoing": true,
     "lengthType": "novel",
     "editionNo": "L04-2",
@@ -2108,12 +2160,12 @@ const BOOKS = [
     "seriesId": "jongno-radio",
     "seriesTitle": "종로 4가, 새벽 세 시의 전파사",
     "chapterNo": 3,
-    "totalChapters": 3,
+    "totalChapters": 4,
     "isSerialOngoing": true,
     "lengthType": "novel",
     "editionNo": "L04-3",
     "title": "종로 4가, 새벽 세 시의 전파사 — 3장. 대답하는 전파",
-    "episodeLabel": "3장 · 연재 중",
+    "episodeLabel": "3 / 4장",
     "genre": "SF",
     "genreDetail": "오리지널 장편 · 연재 중",
     "author": "오늘의 책방 오리지널",
